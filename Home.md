@@ -1,1 +1,1 @@
-### Enroll & Verify face sample images are as follows.
+## Enroll & Verify face sample images are as follows.
