@@ -1,4 +1,4 @@
-## verify facial images
+## Verify facial images
 ![31_4K_1_Cap_Both_1_Front_86091](https://github.com/EtriHRIFace/Face-Dataset/assets/149992598/3a4a8024-466c-4103-83a3-c3e846f14902)
 ![31_4K_1_Cap_Left_4_Right_78503](https://github.com/EtriHRIFace/Face-Dataset/assets/149992598/946ff374-bcbb-4d55-81e6-def914403d66)
 ![31_4K_1_Mask_Left_4_Front_35487](https://github.com/EtriHRIFace/Face-Dataset/assets/149992598/dc33248e-596b-496d-a388-15744cb1f480)
